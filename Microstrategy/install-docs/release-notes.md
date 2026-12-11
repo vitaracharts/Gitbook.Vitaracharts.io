@@ -4,30 +4,24 @@ description: Here's the list of all changes in each release (latest release firs
 
 # Release Notes
 
-##
-
 ## 5.4.1
 
 * Enhancement: Added highlighting support along with data filtering using Target Visualization.
-* Bug Fix: Sankey Chart filtering not working as expected with Network Graph setting.
-* Bug Fix: Column Chart axis label alignment defaulting to center when label rotation is set to 0.
-* Security Fix: Added enforceMarkerWhitelist in custom/global.txt (off by default) to restrict the image sources used by markers, background images, tooltips and labels to the deployment’s own origin plus the HTTPS domains listed in custom/whitelist.txt.
-* Security Fix: Removed deprecated task causing unrestricted file read vulnerability.
-
-## 5.4.0
+* ​Bug Fix: Sankey Chart filtering not working as expected with Network Graph setting.
+* ​Bug Fix: Column Chart axis label alignment defaulting to center when label rotation is set to 0.
+* ​Security Fix: Added enforceMarkerWhitelist in custom/global.txt (off by default) to restrict the image sources used by markers, background images, tooltips and labels to the deployment’s own origin plus the HTTPS domains listed in custom/whitelist.txt.
+* ​Security Fix: Removed deprecated task causing unrestricted file read vulnerability.
 
 ## 5.4.0
 
 * Improvement : usability improvements to the customization tool
-* Bug Fix: Stacked Bar Chart Zoom issue causing blank space with auto scroll enabled.
-* Bug Fix: Column Range Chart threshold-specific data labels causing floating markers.
-* Bug Fix: Column Range Chart inconsistent error message for NULL values between attributes\
-  and metrics.
-* Bug Fix: Sankey Chart node colors not reflecting across all levels.
-* Bug Fix: Sankey Chart nodes with the same name in different attributes not being colored\
-  correctly.
-* Bug Fix: Bar Chart IBCS scaling issue.
-* Bug Fix: Data Marker size and label positioning issue
+* ​Bug Fix: Stacked Bar Chart Zoom issue causing blank space with auto scroll enabled.
+* ​Bug Fix: Column Range Chart threshold-specific data labels causing floating markers.
+* Bug Fix: Column Range Chart inconsistent error message for NULL values between attributes and metrics.
+* ​Bug Fix: Sankey Chart node colors not reflecting across all levels.
+* ​Bug Fix: Sankey Chart nodes with the same name in different attributes not being colored correctly.
+* ​Bug Fix: Bar Chart IBCS scaling issue.
+* ​Bug Fix: Data Marker size and label positioning issue
 
 ### 5.3.14
 

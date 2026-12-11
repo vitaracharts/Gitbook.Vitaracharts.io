@@ -226,8 +226,8 @@ Expected Behavior:
 
 #### &#x20;External Image Whitelist Configuration
 
-Starting with VitaraCharts version **5.4.1**, a new configuration option, **enforceMarkerWhitelist**, has been introduced in the Customization Tool to enhance security by controlling the usage of external image sources in charts.
+Starting with VitaraCharts version 5.4.1, a new configuration option, enforceMarkerWhitelist, has been introduced in the Customization Tool to enhance security by controlling the usage of external image sources in charts.
 
-For more details about this feature, refer to the **screenshot** below and [click here ](https://docs.vitaracharts.com/~/revisions/4PEbEsbpLuapU8yo2lIu/customization-guide/whitelist-external-image-sources)to learn more about its behavior and configuration instructions.
+For more details about this feature, refer to the screenshot below and [click here ](https://docs.vitaracharts.com/~/revisions/4PEbEsbpLuapU8yo2lIu/customization-guide/whitelist-external-image-sources)to learn more about its behavior and configuration instructions.
 
 <img src="../.gitbook/assets/Pasted image 2026-12-11 06.36.38.png" alt="" height="317" width="624">
