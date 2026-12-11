@@ -19,8 +19,6 @@ This release supports full editing of global.txt and translation files. Partial 
 
 **Clear your browser cache** to ensure the updated customization appears correctly in the visualizations
 
-<br>
-
 <figure><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeDpy5QNGIHTa5oTkFoNxSBaJIhDBvykOw4ccYpaw4Su3AdjMeuPgTjmSc606gI6vQWHvhn94-6oLV6gKUO-NZA_IU0nefPjUFRDo4Pqf8r6tsfXH6EOTbCsl246I3wp4vRd0GT4w?key=GOHD-Vwdy0sntCqAMUofbw" alt=""><figcaption></figcaption></figure>
 
 ### Adding a Custom Palette
@@ -31,10 +29,10 @@ This release supports full editing of global.txt and translation files. Partial 
 4. Your palette will now appear in the saved list:
 
 * **Enable it** using the checkbox.
-* Use **Set as Default** if needed.<br>
+* Use **Set as Default** if needed.
 
 5. Click **Save Changes** (top-right) to apply it to your charts.\
-   To update an existing palette, click **Edit**, adjust the colors, and hit **Save.**<br>
+   To update an existing palette, click **Edit**, adjust the colors, and hit **Save.**
 
 ### Define and Add a Custom Font
 
@@ -81,7 +79,7 @@ The Translation tab allows users to:
 * Edit individual entries in the translation files
 * Switch between multiple language options
 
-Below the screenshot for your reference<br>
+Below the screenshot for your reference
 
 <figure><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcCGZAaak_BaLV_xBJfr_4iVxbBwYO1Bl3E31VeTlf_5BtHlyasif_Q7YoWxvTuXoq_lJ5xn1YhN-UclOrWvipjMtTgh9SuZkFxb53Z5WPNpD-QbM_Jn2XMQOF6nlZadvvFTBpEdw?key=GOHD-Vwdy0sntCqAMUofbw" alt=""><figcaption></figcaption></figure>
 
@@ -92,7 +90,7 @@ Access the customization interface from the following locations:
 * For MicroStrategy Web Application:\
   **/MicroStrategy/plugins/VitaraCharts/utils/customizations.html**
 * For MicroStrategy Library Application:\
-  **/MicroStrategyLibrary/plugins/VitaraCharts/utils/customizations.html**<br>
+  **/MicroStrategyLibrary/plugins/VitaraCharts/utils/customizations.html**
 
 📌 **Note**: Customizations must be applied separately for Web and Library  environments.
 
@@ -138,12 +136,11 @@ Examples:
 If a metric name contains the defined keywords (e.g., AC or Actual), it will automatically be classified under the corresponding scenario.
 
 **Purpose:**\
-Used for scenario detection and metric identification across Actual, Planned, Forecast, and Previous Year.\
-<br>
+Used for scenario detection and metric identification across Actual, Planned, Forecast, and Previous Year.
 
 <figure><img src="../.gitbook/assets/unknown (8) (1).png" alt=""><figcaption></figcaption></figure>
 
-![](<../.gitbook/assets/unknown (1) (1) (1).png>)
+<figure><img src="../.gitbook/assets/unknown (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **Note:**\
 We currently have the capability to rename data labels for IBCS deltas. This feature will soon be added to the Customization Tool. For now, you can add these mappings directly using the IBCSglobal.txt file.
@@ -227,4 +224,10 @@ Expected Behavior:
 
 <img src="../.gitbook/assets/unknown (51).png" alt="" height="284" width="624">
 
-<br>
+#### &#x20;External Image Whitelist Configuration
+
+Starting with VitaraCharts version **5.4.1**, a new configuration option, **enforceMarkerWhitelist**, has been introduced in the Customization Tool to enhance security by controlling the usage of external image sources in charts.
+
+For more details about this feature, refer to the **screenshot** below and [click here ](https://docs.vitaracharts.com/~/revisions/4PEbEsbpLuapU8yo2lIu/customization-guide/whitelist-external-image-sources)to learn more about its behavior and configuration instructions.
+
+<img src="../.gitbook/assets/Pasted image 2026-12-11 06.36.38.png" alt="" height="317" width="624">
